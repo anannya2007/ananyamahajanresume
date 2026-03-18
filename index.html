@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ananya Mahajan | IIMB Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --navy-main: #0a192f;      /* Professional Navy */
+            --forest-accent: #1e3932;  /* Deep Forest Green */
+            --warm-parchment: #f4f1ea; /* Warm, non-white background */
+            --leaf-soft: #dce6e0;      /* Muted accent */
+            --border-width: 15px;      /* Navy outline thickness */
+        }
+
+        /* The Navy Outline Effect */
+        html {
+            background-color: var(--navy-main); /* The "Outline" color */
+            padding: var(--border-width);
+            min-height: 100vh;
+        }
+
+        body {
+            background-color: var(--warm-parchment);
+            font-family: 'Inter', sans-serif;
+            color: var(--navy-main);
+            margin: 0;
+            padding: 0;
+            line-height: 1.7;
+            border: 2px solid rgba(10, 25, 47, 0.1); /* Subtle inner trim */
+            min-height: calc(100vh - (var(--border-width) * 2));
+        }
+
+        header {
+            background-color: var(--navy-main);
+            color: #fff;
+            padding: 60px 20px;
+            text-align: center;
+            border-bottom: 5px solid var(--forest-accent);
+        }
+
+        h1 {
+            font-family: 'DM Serif Display', serif;
+            font-size: 3.2rem;
+            margin: 0;
+            letter-spacing: -1px;
+            color: #f4f1ea; /* Warm text on navy */
+        }
+
+        .tagline {
+            font-weight: 300;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            font-size: 0.85rem;
+            margin-top: 10px;
+            color: var(--leaf-soft);
+        }
+
+        .contact-strip {
+            margin-top: 20px;
+            font-size: 0.8rem;
+            opacity: 0.8;
+            font-weight: 300;
+        }
+
+        .main-content {
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 0 30px;
+        }
+
+        section {
+            margin-bottom: 45px;
+        }
+
+        h2 {
+            font-family: 'DM Serif Display', serif;
+            font-size: 1.6rem;
+            color: var(--forest-accent);
+            border-bottom: 1px solid rgba(30, 57, 50, 0.2);
+            padding-bottom: 8px;
+            margin-bottom: 20px;
+        }
+
+        /* Realistic Humanities Entry Style */
+        .entry {
+            margin-bottom: 18px;
+            padding: 15px;
+            border-radius: 8px;
+            background: rgba(255, 255, 255, 0.3); /* Subtle lift from parchment */
+            transition: all 0.3s ease;
+        }
+
+        .entry:hover {
+            background: white;
+            transform: scale(1.01);
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+        }
+
+        .entry-title {
+            font-weight: 600;
+            font-size: 1.05rem;
+            display: flex;
+            justify-content: space-between;
+            color: var(--navy-main);
+        }
+
+        .date {
+            font-size: 0.8rem;
+            color: #777;
+            font-weight: 400;
+        }
+
+        /* Skill Pills */
+        .pill-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 12px;
+        }
+
+        .pill {
+            background: transparent;
+            border: 1px solid var(--navy-main);
+            padding: 3px 12px;
+            border-radius: 4px;
+            font-size: 0.8rem;
+            color: var(--navy-main);
+        }
+
+        .pill.forest {
+            background: var(--forest-accent);
+            color: var(--warm-parchment);
+            border: none;
+        }
+
+        /* Sustainability Box - Earthy Tone */
+        .eco-box {
+            background: var(--forest-accent);
+            color: var(--warm-parchment);
+            padding: 35px;
+            border-radius: 4px;
+            margin-top: 50px;
+            position: relative;
+        }
+
+        .eco-box h2 {
+            color: var(--leaf-soft);
+            border-bottom-color: rgba(220, 230, 224, 0.2);
+        }
+
+        blockquote {
+            font-style: italic;
+            border-left: 2px solid var(--leaf-soft);
+            padding-left: 15px;
+            margin: 15px 0;
+            font-size: 1.1rem;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            font-size: 0.75rem;
+            color: var(--navy-main);
+            opacity: 0.6;
+            letter-spacing: 1px;
+        }
+
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Ananya Mahajan</h1>
+    <div class="tagline">BBA DBE Student @ IIM Bangalore | Classical Artist</div>
+    <div class="contact-strip">
+        ananyamah25@iimb.ac.in • Mumbai • Born 28.06.2007
+    </div>
+</header>
+
+<div class="main-content">
+
+    <section>
+        <h2>Education</h2>
+        <div class="entry">
+            <div class="entry-title">IIM Bangalore <span class="date">2025 - Present</span></div>
+            <p>Bachelor of Business Administration (DBE) - 1st Year</p>
+        </div>
+        <div class="entry">
+            <div class="entry-title">CBSE Board (Humanities) <span class="date">95.6% | 2025</span></div>
+            <p>Achieved top tier percentile with focus on Humanities.</p>
+        </div>
+        <div class="entry">
+            <div class="entry-title">Maharashtra SSC Board <span class="date">92.4% | 2023</span></div>
+            <p>Consistent academic excellence throughout secondary school.</p>
+        </div>
+    </section>
+
+    <section>
+        <h2>Achievements</h2>
+        <div class="entry">
+            <div class="entry-title">Nickelodeon Scholarship</div>
+            <p>Scholarship of ₹50,000 won for singing (2016).</p>
+        </div>
+        <div class="entry">
+            <div class="entry-title">Trinity College London</div>
+            <p>Grade 7 Communication Skills in Spoken English.</p>
+        </div>
+        <div class="entry">
+            <div class="entry-title">Cultural Recognition</div>
+            <p>Competed at State Level (Bharat Vikas Singing). Followed by Sukanya Shankar on Instagram.</p>
+        </div>
+    </section>
+
+    <section>
+        <h2>Artistic Background</h2>
+        <div class="entry">
+            <div class="entry-title">Fine Arts Training (5 Year Certifications)</div>
+            <p>Hindustani Classical (Gandharva Mahavidyalaya) & Bharatanatyam (Mumbai University).</p>
+        </div>
+        <p><strong>Musical Instruments:</strong></p>
+        <div class="pill-container">
+            <span class="pill">Sitar</span>
+            <span class="pill">Ukulele</span>
+            <span class="pill">Keyboard</span>
+            <span class="pill">Harmonium</span>
+            <span class="pill">Tanpura</span>
+        </div>
+    </section>
+
+    <section>
+        <h2>Volunteering & Languages</h2>
+        <p>School-level volunteer for <strong>Bal Bhavan</strong> and <strong>Rotary Club</strong>.</p>
+        <div class="pill-container">
+            <span class="pill forest">English</span>
+            <span class="pill forest">Hindi</span>
+            <span class="pill forest">Marathi</span>
+            <span class="pill forest">Bangla</span>
+            <span class="pill forest">Japanese</span>
+        </div>
+    </section>
+
+    <section class="eco-box">
+        <h2>Environmental Stewardship</h2>
+        <blockquote>
+            "Advocating for conscious consumption and an earthy, sustainable future."
+        </blockquote>
+        <p>Passionate about environmentalism, I believe in integrating sustainability into our daily habits and global commerce for a healthier planet.</p>
+    </section>
+
+</div>
+
+<footer>
+    ESTABLISHED 2026 • HAND-CODED FOR IIMBx
+</footer>
+
+</body>
+</html>
